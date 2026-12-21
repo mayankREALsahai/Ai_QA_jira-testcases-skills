@@ -1,0 +1,55 @@
+{
+  "defaults": {
+    "project": "GHIX",
+    "issue_type": "Test",
+    "summary_prefix": "FS: ",
+    "component": "Ticket Management",
+    "fix_version": "CORP-27.3",
+    "assignee": "Mayank Sahai",
+    "reporter": "Mayank Sahai",
+    "test_engineers": "Mayank Sahai",
+    "labels": [
+      "GA-27.3-TestCase",
+      "VA-27.3-TestCase",
+      "PA-27.3-TestCase",
+      "MN-27.3-TestCase",
+      "NM-27.3-TestCase",
+      "NJ-27.3-TestCase",
+      "IL-27.3-TestCase",
+      "OR-27.3-TestCase"
+    ]
+  },
+  "testcases": [
+    {
+      "title": "Verify that a support user can search for a member and open their ticket details",
+      "objectives": "Verify that a logged-in user can search for an existing member under Manage Member and view their ticket details without errors.",
+      "prerequisites": "User has valid login credentials with Ticket Management access. At least one active member with an existing ticket is present in the system.",
+      "linked_issues": [
+        "HIX-000001",
+        "HIX-000002"
+      ],
+      "steps": [
+        {
+          "step": "Log in to the application with a valid user account.",
+          "data": "Valid username and password",
+          "expected": "User is logged in and lands on the home dashboard."
+        },
+        {
+          "step": "Go to Manage Member from the main navigation menu.",
+          "data": "",
+          "expected": "Manage Member search page opens."
+        },
+        {
+          "step": "Enter the member name or ID in the search box and click Search.",
+          "data": "Existing member ID",
+          "expected": "Matching member record appears in the search results."
+        },
+        {
+          "step": "Click on the member record and open the Tickets tab.",
+          "data": "",
+          "expected": "Ticket list is displayed and clicking a ticket opens its details."
+        }
+      ]
+    }
+  ]
+}
